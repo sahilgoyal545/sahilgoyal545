@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hello, I'm Sahil Goyal
 
-<!--
-**sahilgoyal545/sahilgoyal545** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## SOC Analyst | Cybersecurity
 
-Here are some ideas to get you started:
+I'm a BCA student with a strong interest in cybersecurity, particularly Security Operations, threat detection, and incident investigation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy analysing security events, investigating suspicious activity, and understanding how attacks appear across endpoint and network logs. My focus is on practical security analysis and developing skills required in a SOC environment.
+
+## Objective
+
+To build a career in Security Operations, focusing on security monitoring, alert triage, log analysis, threat investigation, and incident response as a Tier 1 SOC Analyst.
+
+## Skills
+
+| Skill | Practical Exposure |
+|---|---|
+| Windows Security Event Analysis | Event IDs 4624, 4625, 4688 |
+| SIEM & Log Analysis | Splunk, SPL |
+| Endpoint Investigation | Windows Event Viewer, process analysis |
+| Network Traffic Analysis | Wireshark |
+| Security Investigation | TryHackMe hands-on labs |
+| Threat Analysis | VirusTotal, ANY.RUN, malware analysis fundamentals |
+
+## Tools
+
+### SIEM & Log Analysis
+- Splunk
+
+### Network Analysis
+- Wireshark
+
+### Operating Systems & Investigation
+- Windows
+- Kali Linux
+- Windows Event Viewer
+
+### Threat Analysis
+- VirusTotal
+- ANY.RUN
+- Hybrid Analysis
+
+## Training
+
+### Cybersecurity Training — PerseVex
+- Studied defensive security concepts and SOC workflows.
+- Gained exposure to Splunk and security log analysis.
+- Explored malware-analysis platforms including VirusTotal, ANY.RUN and Hybrid Analysis.
+- Worked with cybersecurity investigation concepts and tools.
+
+## Certifications
+
+Add verified certifications here.
+
+## Projects
+
+Practical investigations and documented lab work will be showcased here as they are completed.
+
+## Connect
+
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/sahilgoyal-cyber/)
+- TryHackMe: [TryHackMe Profile](https://tryhackme.com/p/sahilgoyal)
+- GitHub: [GitHub Profile](https://github.com/sahilgoyal545)
