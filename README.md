@@ -39,21 +39,28 @@ To build a career in Security Operations, focusing on security monitoring, alert
 - ANY.RUN
 - Hybrid Analysis
 
-## Training
+## Certifications & Training
 
-### Cybersecurity Training — PerseVex
-- Studied defensive security concepts and SOC workflows.
-- Gained exposure to Splunk and security log analysis.
-- Explored malware-analysis platforms including VirusTotal, ANY.RUN and Hybrid Analysis.
-- Worked with cybersecurity investigation concepts and tools.
+- **CS50x — Introduction to Computer Science**
+  - Issued by: Harvard University / CS50
+  - Year: 2025
+  - [View Certificate](ADD_CS50_CERTIFICATE_LINK)
 
-## Certifications
+- **Cybersecurity Training — PerseVex**
+  - Course Completion Certificate
+  - Internship Completion Certificate
+  - Capstone Project Completion Certificate
 
-Add verified certifications here.
+## Achievements & Participation
+
+- **OneEarth International Hackathon 2025**
+  - Certificate of Participation
+
+- **Cybersecurity Workshop Webinar**
+  - Certificate of Participation
 
 ## Projects
 
-Practical investigations and documented lab work will be showcased here as they are completed.
 
 ## Connect
 
