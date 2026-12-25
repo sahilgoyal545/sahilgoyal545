@@ -44,7 +44,7 @@ To build a career in Security Operations, focusing on security monitoring, alert
 - **CS50x — Introduction to Computer Science**
   - Issued by: Harvard University / CS50
   - Year: 2025
-  - [View Certificate](certificates/CS50x-Introduction-to-Computer-Science.pdf)
+  - [View Certificate](certificates/CS50x/CS50x-Introduction-to-Computer-Science.pdf)
 
 - **Cybersecurity Training — PerseVex**
   - Course Completion Certificate
