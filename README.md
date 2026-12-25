@@ -50,6 +50,7 @@ To build a career in Security Operations, focusing on security monitoring, alert
   - Course Completion Certificate
   - Internship Completion Certificate
   - Capstone Project Completion Certificate
+  - [View Certificates](certificates/PerseVex/)
 
 ## Achievements & Participation
 
