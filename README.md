@@ -56,9 +56,11 @@ To build a career in Security Operations, focusing on security monitoring, alert
 
 - **OneEarth International Hackathon 2025**
   - Certificate of Participation
+  - [View Certificates](certificates/OneEarth/OneEarth-Hackathon-2025.pdf)
 
 - **Cybersecurity Workshop Webinar**
   - Certificate of Participation
+  - [View Certificates](certificates/Workshop/Cybersecurity-Workshop.pdf.pdf)
 
 ## Projects
 
