@@ -62,8 +62,13 @@ To build a career in Security Operations, focusing on security monitoring, alert
   - Certificate of Participation
   - [View Certificates](certificates/Workshop/Cybersecurity-Workshop.pdf.pdf)
 
-## Projects
+# SOC-Investigations
 
+A collection of hands-on cybersecurity investigations and technical reports.
+
+## Investigations
+
+### 01. PowerShell ClickFix Investigation [View Investigation](./1%20powershell_clickfix/README.md)
 
 ## Connect
 
