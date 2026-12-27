@@ -68,7 +68,7 @@ A collection of hands-on cybersecurity investigations and technical reports.
 
 ## Investigations
 
-### 01. PowerShell ClickFix Investigation [View Investigation](./1%20powershell_clickfix/README.md)
+### 01. PowerShell ClickFix Investigation [View Investigation](https://github.com/sahilgoyal545/SOC-Investigations/blob/main/1%20powershell_clickfix/README.md)
 
 ## Connect
 
