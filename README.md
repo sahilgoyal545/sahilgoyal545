@@ -19,7 +19,6 @@ To build a career in Security Operations, focusing on security monitoring, alert
 | Endpoint Investigation | Windows Event Viewer, process analysis |
 | Network Traffic Analysis | Wireshark |
 | Security Investigation | TryHackMe hands-on labs |
-| Threat Analysis | VirusTotal, ANY.RUN, malware analysis fundamentals |
 
 ## Tools
 
@@ -36,8 +35,6 @@ To build a career in Security Operations, focusing on security monitoring, alert
 
 ### Threat Analysis
 - VirusTotal
-- ANY.RUN
-- Hybrid Analysis
 
 ## Certifications & Training
 
