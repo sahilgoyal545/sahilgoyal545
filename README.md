@@ -69,6 +69,7 @@ A collection of hands-on cybersecurity investigations and technical reports.
 ## Investigations
 
 ### 01. PowerShell ClickFix Investigation [View Investigation](https://github.com/sahilgoyal545/SOC-Investigations/blob/main/1%20powershell_clickfix/README.md)
+### 02. Brute Force Login Investigation [View Investigation](https://github.com/sahilgoyal545/SOC-Investigations/blob/main/2_brute-force-login/README.md)
 
 ## Connect
 
